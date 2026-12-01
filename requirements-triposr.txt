@@ -1,0 +1,7 @@
+# TripoSR Inference Dependencies (install AFTER PyTorch CUDA)
+transformers>=4.41.0
+einops>=0.8.0
+omegaconf>=2.3.0
+PyMCubes>=0.1.6
+imageio>=2.34.0
+xatlas>=0.0.9
